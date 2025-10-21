@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Confirmar Viaje"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Origen -->
+        <EditText
+            android:id="@+id/etOrigin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Origen"
+            android:enabled="false"
+            android:background="@android:color/darker_gray"
+            android:padding="12dp"/>
+
+        <!-- Destino -->
+        <EditText
+            android:id="@+id/etDestination"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Destino"
+            android:enabled="false"
+            android:background="@android:color/darker_gray"
+            android:padding="12dp"
+            android:layout_marginTop="16dp"/>
+
+        <!-- Fecha -->
+        <EditText
+            android:id="@+id/etDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Fecha"
+            android:enabled="false"
+            android:background="@android:color/darker_gray"
+            android:padding="12dp"
+            android:layout_marginTop="16dp"/>
+
+        <!-- Hora -->
+        <EditText
+            android:id="@+id/etTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Hora"
+            android:enabled="false"
+            android:background="@android:color/darker_gray"
+            android:padding="12dp"
+            android:layout_marginTop="16dp"/>
+
+        <!-- Tipo de vehículo -->
+        <EditText
+            android:id="@+id/etType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Tipo de vehículo"
+            android:enabled="false"
+            android:background="@android:color/darker_gray"
+            android:padding="12dp"
+            android:layout_marginTop="16dp"/>
+
+        <!-- Precio -->
+        <EditText
+            android:id="@+id/etPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Precio"
+            android:enabled="false"
+            android:background="@android:color/darker_gray"
+            android:padding="12dp"
+            android:layout_marginTop="16dp"/>
+
+        <!-- Botón Confirmar -->
+        <Button
+            android:id="@+id/btnConfirmRide"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Confirmar Viaje"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="@color/purple_500"
+            android:textColor="@android:color/white"
+            android:padding="12dp"/>
+
+    </LinearLayout>
+</ScrollView>

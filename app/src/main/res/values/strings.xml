@@ -1,0 +1,53 @@
+<resources>
+    <!-- 🔹 Nombre de la app -->
+    <string name="app_name">LinkGo</string>
+
+    <!-- 🔹 Login -->
+    <string name="login_email_hint">Correo electrónico</string>
+    <string name="login_password_hint">Contraseña</string>
+    <string name="login_button">Iniciar Sesión</string>
+    <string name="login_no_account">¿No tienes cuenta?</string>
+    <string name="login_error_empty_email">Ingrese su correo</string>
+    <string name="login_error_empty_password">Ingrese su contraseña</string>
+    <string name="login_success">Inicio de sesión exitoso</string>
+    <string name="login_error">Error: %1$s</string>
+
+    <!-- 🔹 Registro -->
+    <string name="register_button">Registrarse</string>
+    <string name="register_name_hint">Nombre completo</string>
+    <string name="register_email_hint">Correo electrónico</string>
+    <string name="register_password_hint">Contraseña</string>
+
+    <!-- 🔹 Main -->
+    <string name="main_welcome">Bienvenido a LinkGo</string>
+
+    <!-- 🔹 RideCreateActivity -->
+    <string name="ride_create_title">Crear Nuevo Viaje</string>
+    <string name="ride_origin_hint">Origen</string>
+    <string name="ride_destination_hint">Destino</string>
+    <string name="ride_date_hint">Seleccionar Fecha</string>
+    <string name="ride_time_hint">Seleccionar Hora</string>
+    <string name="ride_type_label">Tipo de vehículo</string>
+    <string name="ride_price_hint">Precio (S/.)</string>
+    <string name="ride_create_button">Crear Viaje</string>
+    <string name="ride_error_fill_fields">Complete todos los campos</string>
+    <string name="ride_error_invalid_price">Ingrese un precio válido</string>
+
+    <!-- 🔹 RideConfirmationActivity -->
+    <string name="ride_confirmation_title">Confirmación de Viaje</string>
+    <string name="ride_origin_label">Origen:</string>
+    <string name="ride_destination_label">Destino:</string>
+    <string name="ride_date_label">Fecha:</string>
+    <string name="ride_time_label">Hora:</string>
+    <string name="ride_type_label_confirmation">Tipo de vehículo:</string>
+    <string name="ride_price_label">Precio:</string>
+    <string name="ride_finish_button">Finalizar</string>
+
+    <!-- 🔹 Vehículos -->
+    <string-array name="vehicle_types">
+        <item>Sedán</item>
+        <item>SUV</item>
+        <item>Motocicleta</item>
+    </string-array>
+
+</resources>

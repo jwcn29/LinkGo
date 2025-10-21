@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Campo de búsqueda de origen -->
+        <EditText
+            android:id="@+id/etOrigin"
+            android:hint="Origen"
+            android:inputType="text"
+            android:drawableStart="@android:drawable/ic_menu_mylocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:drawable/editbox_background"
+            android:padding="10dp"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Campo de búsqueda de destino -->
+        <EditText
+            android:id="@+id/etDestination"
+            android:hint="Destino"
+            android:inputType="text"
+            android:drawableStart="@android:drawable/ic_menu_directions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:drawable/editbox_background"
+            android:padding="10dp"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Campo de búsqueda de fecha -->
+        <EditText
+            android:id="@+id/etDate"
+            android:hint="Fecha (yyyy-mm-dd)"
+            android:inputType="date"
+            android:drawableStart="@android:drawable/ic_menu_today"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:drawable/editbox_background"
+            android:padding="10dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Botón para buscar -->
+        <Button
+            android:id="@+id/btnSearch"
+            android:text="Buscar Viajes"
+            android:textAllCaps="false"
+            android:backgroundTint="@color/purple_500"
+            android:textColor="@android:color/white"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp" />
+
+        <!-- RecyclerView para mostrar los resultados -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvRides"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scrollbars="vertical"
+            android:layout_marginTop="12dp"
+            android:dividerHeight="8dp" />
+
+    </LinearLayout>
+</ScrollView>

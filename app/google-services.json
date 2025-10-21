@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "797576300459",
+    "firebase_url": "https://linkgo-42e90-default-rtdb.firebaseio.com",
+    "project_id": "linkgo-42e90",
+    "storage_bucket": "linkgo-42e90.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:797576300459:android:db56835a57911fbc6634ee",
+        "android_client_info": {
+          "package_name": "com.linkgo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGT3pzSKy8DzxZPAEjMvpu-mB3OE7-aB8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

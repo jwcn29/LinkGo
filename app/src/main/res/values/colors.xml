@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 🎨 Colores básicos -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- 💜 Colores del tema principal -->
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+
+    <!-- 🔵 Paleta personalizada (Material Blue) -->
+    <color name="primary">#2196F3</color>        <!-- Azul principal -->
+    <color name="primary_dark">#1976D2</color>   <!-- Azul oscuro -->
+    <color name="accent">#03A9F4</color>         <!-- Azul claro -->
+
+    <!-- ⚪ Tonos neutros -->
+    <color name="gray_light">#F5F5F5</color>     <!-- Fondo claro -->
+    <color name="gray_medium">#BDBDBD</color>    <!-- Texto medio -->
+    <color name="gray_dark">#757575</color>      <!-- Texto secundario -->
+    <color name="divider">#E0E0E0</color>        <!-- Líneas de división -->
+
+    <!-- ❤️ Colores de estado -->
+    <color name="red">#D32F2F</color>            <!-- Error / eliminar -->
+    <color name="green">#4CAF50</color>          <!-- Éxito -->
+    <color name="orange">#FF9800</color>         <!-- Advertencia -->
+    <color name="info_blue">#03A9F4</color>      <!-- Información -->
+
+    <!-- 🟦 Fondo general de la app -->
+    <color name="background_light">#FAFAFA</color>
+    <color name="background_dark">#121212</color>
+
+    <!-- 🔹 Botones y acentos -->
+    <color name="btn_primary">#6200EE</color>
+    <color name="btn_secondary">#03DAC5</color>
+    <color name="btn_text_white">#FFFFFF</color>
+
+    <!-- 🔹 Campos de texto -->
+    <color name="input_background">#F0F0F0</color>
+    <color name="input_hint">#9E9E9E</color>
+
+    <!-- 🔹 Mapas y ubicaciones -->
+    <color name="map_marker_driver">#FF5722</color>
+    <color name="map_marker_passenger">#4CAF50</color>
+
+</resources>
